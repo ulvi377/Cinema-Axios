@@ -1,0 +1,41 @@
+{
+  "movies": [
+    {
+      "id": "1",
+      "name": "Spider-Man: No Way Home",
+      "description": "With Spider-Man's identity now revealed, Peter asks Doctor Strange for help. When a spell goes wrong, dangerous foes from other worlds start to appear, forcing Peter to discover what it truly means to be Spider-Man.",
+      "trailerUrl": "https://www.youtube.com/embed/rt-2cxAiPJk"
+    },
+    {
+      "id": "2",
+      "name": "Interstellar",
+      "description": "A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival. A beautiful masterpiece directed by Christopher Nolan exploring love, time, and gravity.",
+      "trailerUrl": "https://www.youtube.com/embed/zSWdZVtXT7E"
+    },
+    {
+      "id": "3",
+      "name": "The Dark Knight",
+      "description": "When the menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman must accept one of the greatest psychological and physical tests of his ability to fight injustice.",
+      "trailerUrl": "https://www.youtube.com/embed/EXeTwQWrcwY"
+    },
+    {
+      "id": "4",
+      "name": "Avatar: The Way of Water",
+      "description": "Jake Sully lives with his newfound family formed on the extrasolar moon Pandora. Once a familiar threat returns to finish what was previously started, Jake must work with Neytiri and the army of the Na'vi race to protect their home.",
+      "trailerUrl": "https://www.youtube.com/embed/d9MyW72ELq0"
+    },
+    {
+      "id": "5",
+      "name": "The Batman (2022)",
+      "description": "Batman ventures into Gotham City's underworld when a sadistic killer leaves behind a trail of cryptic clues. As the evidence begins to lead closer to home and the scale of the perpetrator's plans becomes clear, he must forge new relationships.",
+      "trailerUrl": "https://www.youtube.com/embed/mqqft2x_Aa4"
+    },
+    {
+      "id": "6",
+      "name": "Dune: Part Two",
+      "description": "Paul Atreides unites with Chani and the Fremen while seeking revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the universe, he endeavors to prevent a terrible future only he can foresee.",
+      "trailerUrl": "https://www.youtube.com/embed/Way9Dexny3w"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
